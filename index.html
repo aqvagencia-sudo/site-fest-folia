@@ -1,0 +1,1785 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fest Folia Eventos | Locação de Brinquedos Infláveis em Sorocaba</title>
+<meta name="description" content="Há mais de 27 anos levando alegria e diversão para Sorocaba e região. Brinquedos infláveis importados, higienizados e seguros para festas e eventos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Paytone+One&display=swap" rel="stylesheet">
+<style>
+:root {
+  --laranja: #F59A2E;
+  --laranja-escuro: #E07F10;
+  --amarelo: #FFD64E;
+  --azul: #35C2D4;
+  --azul-escuro: #1FA8BA;
+  --rosa: #FF6B9D;
+  --verde: #4CAF50;
+  --branco: #FFFFFF;
+  --cinza-claro: #F8F8F8;
+  --texto: #2D2D2D;
+  --texto2: #666;
+  --sombra: 0 8px 32px rgba(0,0,0,0.12);
+  --sombra-hover: 0 16px 48px rgba(0,0,0,0.2);
+  --radius: 20px;
+  --radius-sm: 12px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  color: var(--texto);
+  overflow-x: hidden;
+}
+
+/* ─── HEADER ─── */
+header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+  padding: 0 5%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Paytone One', sans-serif;
+  font-size: 26px;
+  color: var(--laranja);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo span { color: var(--azul); }
+
+nav { display: flex; align-items: center; gap: 6px; }
+
+nav a {
+  text-decoration: none;
+  color: var(--texto);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 50px;
+  transition: all .2s;
+}
+nav a:hover { background: var(--amarelo); color: var(--texto); }
+
+.btn-wpp-header {
+  background: #25D366;
+  color: #fff !important;
+  padding: 10px 20px !important;
+  border-radius: 50px !important;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 800 !important;
+  font-size: 13px !important;
+}
+.btn-wpp-header:hover { background: #1ebe5a !important; }
+
+.hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
+.hamburger span { width: 25px; height: 3px; background: var(--laranja); border-radius: 3px; transition: all .3s; }
+
+/* ─── HERO ─── */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFF3D6 0%, #FFE4A0 40%, #FFD64E 100%);
+  display: flex;
+  align-items: center;
+  padding: 100px 5% 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -100px; right: -100px;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(245,154,46,0.3) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.hero::after {
+  content: '🎈🎊🎉';
+  position: absolute;
+  font-size: 120px;
+  top: 60px; right: 5%;
+  opacity: 0.15;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.hero-content {
+  max-width: 600px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--laranja);
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 24px;
+  animation: slideDown .8s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero h1 {
+  font-family: 'Paytone One', sans-serif;
+  font-size: clamp(36px, 6vw, 64px);
+  line-height: 1.1;
+  color: var(--texto);
+  margin-bottom: 20px;
+  animation: slideUp .8s ease .1s both;
+}
+
+.hero h1 em {
+  font-style: normal;
+  color: var(--laranja-escuro);
+  position: relative;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 36px;
+  animation: slideUp .8s ease .2s both;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-btns {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  animation: slideUp .8s ease .3s both;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #25D366;
+  color: #fff;
+  text-decoration: none;
+  padding: 16px 32px;
+  border-radius: 50px;
+  font-size: 17px;
+  font-weight: 800;
+  box-shadow: 0 6px 24px rgba(37,211,102,0.4);
+  transition: all .3s;
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(37,211,102,0.5); }
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--laranja);
+  color: #fff;
+  text-decoration: none;
+  padding: 16px 32px;
+  border-radius: 50px;
+  font-size: 17px;
+  font-weight: 800;
+  box-shadow: 0 6px 24px rgba(245,154,46,0.4);
+  transition: all .3s;
+}
+.btn-secondary:hover { transform: translateY(-3px); background: var(--laranja-escuro); }
+
+/* Stats */
+.stats-bar {
+  background: linear-gradient(135deg, var(--laranja) 0%, var(--laranja-escuro) 100%);
+  padding: 40px 5%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.stat-item { color: #fff; }
+.stat-num {
+  font-family: 'Paytone One', sans-serif;
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1;
+  display: block;
+}
+.stat-label { font-size: 14px; font-weight: 700; opacity: .9; margin-top: 6px; }
+
+/* ─── SECTION GERAL ─── */
+section { padding: 80px 5%; }
+
+.section-header { text-align: center; margin-bottom: 56px; }
+.section-tag {
+  display: inline-block;
+  background: var(--amarelo);
+  color: var(--texto);
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.section-title {
+  font-family: 'Paytone One', sans-serif;
+  font-size: clamp(28px, 4vw, 46px);
+  color: var(--texto);
+  margin-bottom: 14px;
+  line-height: 1.2;
+}
+.section-sub {
+  font-size: 16px;
+  color: var(--texto2);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ─── DIFERENCIAIS ─── */
+.diferenciais { background: var(--cinza-claro); }
+
+.diferenciais-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.dif-card {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 36px 28px;
+  text-align: center;
+  box-shadow: var(--sombra);
+  transition: all .3s;
+  border-top: 5px solid var(--laranja);
+}
+.dif-card:nth-child(2) { border-top-color: var(--azul); }
+.dif-card:nth-child(3) { border-top-color: var(--verde); }
+.dif-card:nth-child(4) { border-top-color: var(--rosa); }
+.dif-card:hover { transform: translateY(-8px); box-shadow: var(--sombra-hover); }
+
+.dif-icon {
+  font-size: 52px;
+  margin-bottom: 18px;
+  display: block;
+}
+.dif-card h3 {
+  font-size: 18px;
+  font-weight: 900;
+  margin-bottom: 10px;
+  color: var(--texto);
+}
+.dif-card p {
+  font-size: 14px;
+  color: var(--texto2);
+  line-height: 1.6;
+}
+
+/* ─── PRODUTOS ─── */
+.produtos { background: #fff; }
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.filter-btn {
+  padding: 10px 22px;
+  border: 2px solid var(--laranja);
+  background: transparent;
+  color: var(--laranja);
+  border-radius: 50px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all .2s;
+}
+.filter-btn:hover, .filter-btn.ativo {
+  background: var(--laranja);
+  color: #fff;
+}
+
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 28px;
+}
+
+.produto-card {
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--sombra);
+  transition: all .3s;
+  border: 1px solid #f0f0f0;
+}
+.produto-card:hover { transform: translateY(-8px); box-shadow: var(--sombra-hover); }
+.produto-card.escondido { display: none; }
+
+.produto-img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  background: linear-gradient(135deg, var(--amarelo), var(--laranja));
+}
+
+.produto-img-placeholder {
+  width: 100%;
+  height: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  background: linear-gradient(135deg, #FFF3D6, #FFD64E);
+}
+
+.produto-body { padding: 20px; }
+
+.produto-categoria {
+  display: inline-block;
+  background: var(--amarelo);
+  color: var(--texto);
+  padding: 3px 12px;
+  border-radius: 50px;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+.produto-card h3 {
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--texto);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.produto-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0;
+}
+.produto-feature {
+  background: #f0f9ff;
+  color: var(--azul-escuro);
+  padding: 3px 10px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.produto-specs {
+  border-top: 1px solid #f0f0f0;
+  margin-top: 14px;
+  padding-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  text-align: center;
+}
+.spec { }
+.spec-val { font-size: 13px; font-weight: 900; color: var(--laranja); }
+.spec-lbl { font-size: 11px; color: var(--texto2); }
+
+.produto-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+  background: #25D366;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 14px;
+  transition: all .2s;
+}
+.produto-cta:hover { background: #1ebe5a; transform: scale(1.02); }
+
+/* ─── SOBRE ─── */
+.sobre { background: linear-gradient(135deg, #FFF8E7 0%, #FFF3D6 100%); }
+
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.sobre-fotos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.sobre-foto {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--sombra);
+}
+.sobre-foto img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform .4s;
+}
+.sobre-foto:hover img { transform: scale(1.05); }
+.sobre-foto:first-child {
+  grid-column: span 2;
+}
+.sobre-foto:first-child img { height: 260px; }
+
+.sobre-texto h2 {
+  font-family: 'Paytone One', sans-serif;
+  font-size: clamp(28px, 3vw, 40px);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+.sobre-texto h2 em {
+  font-style: normal;
+  color: var(--laranja);
+}
+.sobre-texto p {
+  font-size: 16px;
+  color: var(--texto2);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.sobre-diferenciais {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 28px 0;
+}
+.sobre-dif {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--texto);
+}
+.sobre-dif::before {
+  content: '✅';
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* ─── GALERIA ─── */
+.galeria { background: #fff; }
+
+.galeria-grid {
+  columns: 4;
+  gap: 16px;
+}
+
+.galeria-item {
+  break-inside: avoid;
+  margin-bottom: 16px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--sombra);
+  cursor: pointer;
+  position: relative;
+}
+
+.galeria-item img {
+  width: 100%;
+  display: block;
+  transition: transform .4s;
+}
+
+.galeria-item:hover img { transform: scale(1.05); }
+
+.galeria-item::after {
+  content: '🔍';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  font-size: 32px;
+  transition: transform .3s;
+  background: rgba(0,0,0,0.5);
+  width: 60px; height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.galeria-item:hover::after { transform: translate(-50%, -50%) scale(1); }
+
+.galeria-btn-wrap { text-align: center; margin-top: 40px; }
+.btn-ver-mais {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--laranja);
+  color: #fff;
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-weight: 800;
+  font-size: 15px;
+  text-decoration: none;
+  transition: all .3s;
+  border: none;
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+}
+.btn-ver-mais:hover { background: var(--laranja-escuro); transform: translateY(-2px); }
+
+/* ─── AREA ATENDIMENTO ─── */
+.atendimento {
+  background: linear-gradient(135deg, var(--azul) 0%, var(--azul-escuro) 100%);
+  color: #fff;
+  text-align: center;
+}
+
+.atendimento .section-title { color: #fff; }
+.atendimento .section-sub { color: rgba(255,255,255,0.85); }
+.atendimento .section-tag { background: rgba(255,255,255,0.2); color: #fff; }
+
+.cidades-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.cidade-tag {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 700;
+  border: 2px solid rgba(255,255,255,0.3);
+  backdrop-filter: blur(4px);
+}
+
+/* ─── SEGURANÇA ─── */
+.seguranca { background: var(--cinza-claro); }
+
+.seguranca-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.seg-card {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 36px 28px;
+  text-align: center;
+  box-shadow: var(--sombra);
+}
+
+.seg-icon { font-size: 50px; margin-bottom: 16px; display: block; }
+.seg-card h3 { font-size: 17px; font-weight: 900; margin-bottom: 10px; }
+.seg-card p { font-size: 14px; color: var(--texto2); line-height: 1.6; }
+
+/* ─── CONTATO ─── */
+.contato {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: #fff;
+  text-align: center;
+}
+.contato .section-title { color: #fff; }
+.contato .section-sub { color: rgba(255,255,255,0.7); }
+.contato .section-tag { background: var(--laranja); color: #fff; }
+
+.contato-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 40px 0;
+}
+
+.contato-card {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius);
+  padding: 32px 24px;
+  backdrop-filter: blur(10px);
+}
+
+.contato-card .icon { font-size: 44px; margin-bottom: 14px; display: block; }
+.contato-card h3 { font-size: 16px; color: rgba(255,255,255,.6); margin-bottom: 8px; font-weight: 700; }
+.contato-card p, .contato-card a {
+  font-size: 20px;
+  font-weight: 900;
+  color: #fff;
+  text-decoration: none;
+}
+.contato-card a:hover { color: var(--amarelo); }
+
+.contato-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #25D366;
+  color: #fff;
+  text-decoration: none;
+  padding: 20px 48px;
+  border-radius: 50px;
+  font-size: 20px;
+  font-weight: 900;
+  box-shadow: 0 8px 32px rgba(37,211,102,0.4);
+  transition: all .3s;
+  margin-top: 16px;
+}
+.contato-cta:hover { transform: translateY(-4px); box-shadow: 0 16px 48px rgba(37,211,102,0.5); }
+
+/* ─── FOOTER ─── */
+footer {
+  background: #111;
+  color: rgba(255,255,255,0.6);
+  text-align: center;
+  padding: 32px 5%;
+  font-size: 14px;
+}
+footer strong { color: #fff; }
+footer a { color: var(--amarelo); text-decoration: none; }
+
+/* ─── WHATSAPP FLUTUANTE ─── */
+.wpp-float {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.wpp-label {
+  background: #fff;
+  color: var(--texto);
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: var(--sombra);
+  animation: pulse-label 2s ease-in-out infinite;
+}
+@keyframes pulse-label {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .7; }
+}
+
+.wpp-btn {
+  width: 64px;
+  height: 64px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 6px 24px rgba(37,211,102,0.5);
+  text-decoration: none;
+  animation: pulse 2s ease-in-out infinite;
+  transition: transform .2s;
+}
+.wpp-btn:hover { transform: scale(1.1); }
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 6px 24px rgba(37,211,102,0.5); }
+  50% { box-shadow: 0 6px 40px rgba(37,211,102,0.8), 0 0 0 12px rgba(37,211,102,0.15); }
+}
+
+/* ─── LIGHTBOX ─── */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(0,0,0,0.95);
+  align-items: center;
+  justify-content: center;
+}
+.lightbox.aberta { display: flex; }
+.lightbox img {
+  max-width: 90vw;
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 12px;
+}
+.lightbox-close {
+  position: absolute;
+  top: 20px; right: 20px;
+  color: #fff;
+  font-size: 36px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.1);
+  width: 50px; height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+
+/* ─── BANNER DESTAQUE ─── */
+.banner-destaque {
+  background: linear-gradient(135deg, var(--laranja) 0%, #FF6B2B 100%);
+  color: #fff;
+  text-align: center;
+  padding: 40px 5%;
+}
+.banner-destaque h2 {
+  font-family: 'Paytone One', sans-serif;
+  font-size: clamp(22px, 3vw, 36px);
+  margin-bottom: 8px;
+}
+.banner-destaque p { font-size: 16px; opacity: .9; margin-bottom: 24px; }
+
+/* ─── RESPONSIVO ─── */
+@media (max-width: 1024px) {
+  .diferenciais-grid { grid-template-columns: repeat(2, 1fr); }
+  .galeria-grid { columns: 3; }
+  .sobre-grid { grid-template-columns: 1fr; }
+  .sobre-fotos { order: -1; }
+}
+
+@media (max-width: 768px) {
+  nav { display: none; }
+  nav.aberta {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 70px; left: 0; right: 0;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    gap: 4px;
+  }
+  .hamburger { display: flex; }
+
+  .stats-bar { grid-template-columns: repeat(2, 1fr); }
+  .diferenciais-grid { grid-template-columns: 1fr; }
+  .seguranca-grid { grid-template-columns: 1fr; }
+  .contato-cards { grid-template-columns: 1fr; }
+  .galeria-grid { columns: 2; }
+  .produtos-grid { grid-template-columns: 1fr; }
+  .sobre-fotos { grid-template-columns: 1fr; }
+  .sobre-foto:first-child { grid-column: span 1; }
+  .sobre-diferenciais { grid-template-columns: 1fr; }
+  .hero-btns { flex-direction: column; }
+  .btn-primary, .btn-secondary { justify-content: center; }
+  .wpp-label { display: none; }
+}
+
+@media (max-width: 480px) {
+  .galeria-grid { columns: 1; }
+  .stats-bar { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
+
+/* Contador animado */
+.num-contador { display: inline-block; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a href="#" class="logo">Fest<span>Folia</span></a>
+  <nav id="nav">
+    <a href="#produtos">Brinquedos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#atendimento">Cidades</a>
+    <a href="#contato">Contato</a>
+    <a href="https://wa.me/5515997783080?text=Olá!%20Gostaria%20de%20fazer%20um%20orçamento!" class="btn-wpp-header" target="_blank">
+      📲 Orçamento Grátis
+    </a>
+  </nav>
+  <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">⭐ Há mais de 27 anos em Sorocaba e região</div>
+    <h1>Diversão <em>inesquecível</em> para sua festa!</h1>
+    <p>Brinquedos infláveis importados, higienizados e seguros. A empresa mais completa de locação de brinquedos de Sorocaba e região, com mais de 35 opções exclusivas.</p>
+    <div class="hero-btns">
+      <a href="https://wa.me/5515997783080?text=Olá!%20Gostaria%20de%20fazer%20um%20orçamento!" class="btn-primary" target="_blank">
+        📲 Pedir Orçamento
+      </a>
+      <a href="#produtos" class="btn-secondary">
+        🎉 Ver Brinquedos
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <span class="stat-num" data-target="27">0</span><span class="stat-num">+</span>
+    <div class="stat-label">Anos de Experiência</div>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num" data-target="35">0</span><span class="stat-num">+</span>
+    <div class="stat-label">Brinquedos Disponíveis</div>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num" data-target="9">0</span><span class="stat-num"></span>
+    <div class="stat-label">Cidades Atendidas</div>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">💯</span>
+    <div class="stat-label">Satisfação Garantida</div>
+  </div>
+</div>
+
+<!-- DIFERENCIAIS -->
+<section class="diferenciais">
+  <div class="section-header">
+    <div class="section-tag">Por que nos escolher</div>
+    <h2 class="section-title">O que nos torna únicos</h2>
+    <p class="section-sub">Qualidade e segurança que você pode ver e sentir em cada detalhe.</p>
+  </div>
+  <div class="diferenciais-grid">
+    <div class="dif-card">
+      <span class="dif-icon">🏆</span>
+      <h3>27 Anos de Tradição</h3>
+      <p>Desde 1997, transformando festas em momentos inesquecíveis. Uma das empresas mais experientes de Sorocaba e região.</p>
+    </div>
+    <div class="dif-card">
+      <span class="dif-icon">🌍</span>
+      <h3>Brinquedos Importados</h3>
+      <p>Linha exclusiva de infláveis importados com design diferenciado. Produtos que você não encontra em qualquer lugar.</p>
+    </div>
+    <div class="dif-card">
+      <span class="dif-icon">🧼</span>
+      <h3>Higienização Completa</h3>
+      <p>Todos os brinquedos são higienizados antes de cada evento. Sua criança brinca com segurança e limpeza garantidas.</p>
+    </div>
+    <div class="dif-card">
+      <span class="dif-icon">👷</span>
+      <h3>Monitores Treinados</h3>
+      <p>Equipe uniformizada e devidamente treinada. Motores importados blindados com cabo PP para máxima segurança.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER -->
+<div class="banner-destaque">
+  <h2>🎉 Sem taxa de montagem na região central de Sorocaba!</h2>
+  <p>Consulte-nos para taxas nas demais cidades da região.</p>
+  <a href="https://wa.me/5515997783080?text=Olá!%20Quero%20saber%20sobre%20a%20taxa%20de%20montagem." class="contato-cta" style="display:inline-flex;font-size:16px;padding:14px 32px" target="_blank">
+    📲 Consultar Agora
+  </a>
+</div>
+
+<!-- PRODUTOS -->
+<section class="produtos" id="produtos">
+  <div class="section-header">
+    <div class="section-tag">Catálogo Completo</div>
+    <h2 class="section-title">Nossos Brinquedos</h2>
+    <p class="section-sub">Mais de 35 opções de infláveis importados e exclusivos. Filtre por categoria e encontre o ideal para sua festa.</p>
+  </div>
+
+  <div class="filter-bar">
+    <button class="filter-btn ativo" onclick="filtrar('todos', this)">🎉 Todos</button>
+    <button class="filter-btn" onclick="filtrar('toboga', this)">🛝 Tobogãs</button>
+    <button class="filter-btn" onclick="filtrar('castelo', this)">🏰 Castelos</button>
+    <button class="filter-btn" onclick="filtrar('futebol', this)">⚽ Futebol</button>
+    <button class="filter-btn" onclick="filtrar('radicais', this)">🌊 Radicais</button>
+    <button class="filter-btn" onclick="filtrar('adulto', this)">🤠 Adulto</button>
+    <button class="filter-btn" onclick="filtrar('mini', this)">🐣 Mini (bebês)</button>
+    <button class="filter-btn" onclick="filtrar('especial', this)">✨ Especiais</button>
+  </div>
+
+  <div class="produtos-grid" id="produtos-grid">
+
+    <!-- TOBOGÃS -->
+    <div class="produto-card" data-cat="toboga">
+      <img class="produto-img" src="images/WhatsApp Image 2025-12-17 at 09.23.57.jpeg" alt="Tobogã Leão" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🦁</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Tobogã</span>
+        <h3>Tobogã Leão</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Pula Pula</span>
+          <span class="produto-feature">João Bobo</span>
+          <span class="produto-feature">Escalada</span>
+          <span class="produto-feature">Escorregador</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">8×5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">4</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">10 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Tobogã%20Leão!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="toboga">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.03.jpeg" alt="Tobogã/Toboágua Americano" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🌊</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Tobogã</span>
+        <h3>Tobogã/Toboágua Americano</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Com Água</span>
+          <span class="produto-feature">Com Bolinhas</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">8×5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">1</div><div class="spec-lbl">Criança</div></div>
+          <div class="spec"><div class="spec-val">13 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Tobogã%20Americano!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="toboga">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.05 (2).jpeg" alt="Tobogã Colorido com Arco" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🛝</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Tobogã</span>
+        <h3>Tobogã Colorido com Arco</h3>
+        <div class="produto-features">
+          <span class="produto-feature">7m de Altura</span>
+          <span class="produto-feature">Escalada</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">10×5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">2</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">13 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Tobogã%20Colorido%20com%20Arco!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="toboga">
+      <img class="produto-img" src="images/WhatsApp Image 2026-03-02 at 08.37.35 (2).jpeg" alt="Tobogã Colorido" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🛝</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Tobogã</span>
+        <h3>Tobogã Colorido</h3>
+        <div class="produto-features">
+          <span class="produto-feature">6,5m de Altura</span>
+          <span class="produto-feature">Escorregador</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">8,5×5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">2</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">12 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Tobogã%20Colorido!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="toboga">
+      <img class="produto-img" src="images/WhatsApp Image 2026-03-02 at 08.37.04.jpeg" alt="Tobogã Mickey e Minnie" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🐭</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Tobogã</span>
+        <h3>Tobogã Mickey e Minnie</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Pula Pula</span>
+          <span class="produto-feature">Obstáculo</span>
+          <span class="produto-feature">Escalada</span>
+          <span class="produto-feature">Escorregador</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">5,5×3m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">3</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">10 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Tobogã%20Mickey%20e%20Minnie!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <!-- RADICAIS -->
+    <div class="produto-card" data-cat="radicais">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.10 (1).jpeg" alt="Radical Slide" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🌊</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Radical</span>
+        <h3>Radical Slide — Direto na Piscina</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Para Piscina</span>
+          <span class="produto-feature">Importado</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">6,5×4,5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">2</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">13 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Radical%20Slide%20Piscina!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="radicais">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.10 (2).jpeg" alt="Radical Slide com Água ou Bolinhas" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🎿</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Radical</span>
+        <h3>Radical Slide — Com Água ou Bolinhas</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Com Água</span>
+          <span class="produto-feature">Com Bolinhas</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">8,5×4,5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">2</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">13 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Radical%20Slide!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <!-- FUTEBOL -->
+    <div class="produto-card" data-cat="futebol">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.11.30.jpeg" alt="Futebol Aberto" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">⚽</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Futebol</span>
+        <h3>Futebol de Sabão Aberto</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Com Espuma</span>
+          <span class="produto-feature">Diversão garantida</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">10×5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">6</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">13 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Futebol%20de%20Sabão!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="futebol">
+      <img class="produto-img" src="images/WhatsApp Image 2026-03-02 at 08.37.34.jpeg" alt="Futebol Coberto Importado" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">⚽</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Futebol</span>
+        <h3>Futebol Coberto Importado</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Coberto</span>
+          <span class="produto-feature">Importado</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">10×5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">6</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">12 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Futebol%20Coberto%20Importado!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <!-- CASTELOS -->
+    <div class="produto-card" data-cat="castelo">
+      <img class="produto-img" src="images/WhatsApp Image 2026-03-02 at 08.37.36.jpeg" alt="Castelo Pula Pula" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🏰</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Castelo</span>
+        <h3>Castelo Pula Pula</h3>
+        <div class="produto-features">
+          <span class="produto-feature">João Bobo</span>
+          <span class="produto-feature">Pula Pula</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">3,5×3,5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">3</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">6 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Castelo%20Pula%20Pula!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="castelo">
+      <img class="produto-img" src="images/WhatsApp Image 2026-03-02 at 08.37.35 (3).jpeg" alt="Castelo Pula Pula Gigante" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🏯</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Castelo</span>
+        <h3>Castelo Pula Pula Gigante</h3>
+        <div class="produto-features">
+          <span class="produto-feature">5,5m de Altura</span>
+          <span class="produto-feature">Gigante</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">5,5×5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">5</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">10 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Castelo%20Gigante!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="castelo">
+      <img class="produto-img" src="images/WhatsApp Image 2025-12-17 at 09.24.03.jpeg" alt="Castelo Pula Pula Branco Luxo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🤍</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Castelo</span>
+        <h3>Castelo Pula Pula Branco Luxo</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Luxo</span>
+          <span class="produto-feature">Decoração Premium</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">4,5×3,5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">4</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">12 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Castelo%20Branco%20Luxo!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="castelo">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.04.jpeg" alt="Castelo de Bolinhas" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🟡</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Castelo</span>
+        <h3>Castelo de Bolinhas</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Piscina de Bolinhas</span>
+          <span class="produto-feature">João Bobo</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">3,5×3,5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">3</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">6 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Castelo%20de%20Bolinhas!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <!-- MINI -->
+    <div class="produto-card" data-cat="mini">
+      <img class="produto-img" src="images/WhatsApp Image 2026-03-02 at 08.37.35.jpeg" alt="Mini Tobogã Fundo do Mar" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🐟</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Mini</span>
+        <h3>Mini Tobogã Fundo do Mar</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Piscina de Bolinhas</span>
+          <span class="produto-feature">Opcional</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">3,5×2,9m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">2</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">6 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Mini%20Tobogã%20Fundo%20do%20Mar!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="mini">
+      <img class="produto-img" src="images/WhatsApp Image 2026-03-02 at 08.37.04 (1).jpeg" alt="Mini Tobogã com Bolinhas" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🎠</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Mini</span>
+        <h3>Mini Tobogã com Bolinhas</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Bolinhas Coloridas</span>
+          <span class="produto-feature">João Bobo</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">5,5×3,5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">3</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">8 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Mini%20Tobogã%20com%20Bolinhas!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="mini">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.13 (1).jpeg" alt="Mini Piscina de Bolinhas" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🫧</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Mini</span>
+        <h3>Mini Piscina de Bolinhas Branco Luxo</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Bolinhas Brancas</span>
+          <span class="produto-feature">Luxo</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">2,5×2,3m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">3</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">4 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20na%20Mini%20Piscina%20Branco%20Luxo!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="mini">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.14 (1).jpeg" alt="Mini Kit Play" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🪀</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Mini</span>
+        <h3>Mini Kit Play — Escorregador e Gangorra</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Escorregador</span>
+          <span class="produto-feature">Gangorra</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">Kit</div><div class="spec-lbl">Tipo</div></div>
+          <div class="spec"><div class="spec-val">3</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">5 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Mini%20Kit%20Play!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <!-- BARCO PIRATA / MICKEY / JACARÉ / MINI POCKET -->
+    <div class="produto-card" data-cat="especial toboga">
+      <img class="produto-img" src="images/WhatsApp Image 2026-03-02 at 08.37.04 (3).jpeg" alt="Barco Pirata" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🏴‍☠️</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Especial</span>
+        <h3>Barco Pirata Inflável</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Pula Pula</span>
+          <span class="produto-feature">Escalada</span>
+          <span class="produto-feature">Escorregador</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">6×4m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">4</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">10 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Barco%20Pirata%20Inflável!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="castelo especial">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.14 (3).jpeg" alt="Mini Pocket Pirata" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🏴‍☠️</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Castelo</span>
+        <h3>Mini Pocket Pirata Importado</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Pula Pula</span>
+          <span class="produto-feature">Obstáculo</span>
+          <span class="produto-feature">Importado</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">4×4m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">3</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">8 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Mini%20Pocket%20Pirata!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="especial castelo">
+      <img class="produto-img" src="images/WhatsApp Image 2026-03-02 at 08.37.36 (1).jpeg" alt="Mickey Importado" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🐭</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Castelo</span>
+        <h3>Mickey Importado</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Pula Pula</span>
+          <span class="produto-feature">Importado</span>
+          <span class="produto-feature">Mickey</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">4×4m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">3</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">10 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Mickey%20Importado!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="especial">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.14 (2).jpeg" alt="Jacaré Inflável" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🐊</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Especial</span>
+        <h3>Jacaré Inflável</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Pula Pula</span>
+          <span class="produto-feature">Obstáculo</span>
+          <span class="produto-feature">Escorregador</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">5×3m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">3</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">8 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Jacaré%20Inflável!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <!-- ADULTO/RADICAIS -->
+    <div class="produto-card" data-cat="adulto">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.17 (1).jpeg" alt="Guerra de Cotonete" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🥊</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Adulto</span>
+        <h3>Guerra de Cotonete</h3>
+        <div class="produto-features">
+          <span class="produto-feature">2 Pessoas</span>
+          <span class="produto-feature">Toda faixa etária</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">5×5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">2</div><div class="spec-lbl">Pessoas</div></div>
+          <div class="spec"><div class="spec-val">80kg</div><div class="spec-lbl">Peso máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20na%20Guerra%20de%20Cotonete!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="adulto">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.16 (2).jpeg" alt="Touro Mecânico" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🤠</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Adulto</span>
+        <h3>Touro Mecânico</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Animação</span>
+          <span class="produto-feature">Adultos e Crianças</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">5×4,5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">1</div><div class="spec-lbl">Pessoa</div></div>
+          <div class="spec"><div class="spec-val">80kg</div><div class="spec-lbl">Peso máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Touro%20Mecânico!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="adulto radicais">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.30.25.jpeg" alt="Balada Inflável" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🪩</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Especial</span>
+        <h3>Balada Inflável — Disco Play</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Pula Pula</span>
+          <span class="produto-feature">Globo de Luz</span>
+          <span class="produto-feature">Som</span>
+          <span class="produto-feature">LED</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">7m Ø</div><div class="spec-lbl">Diâmetro</div></div>
+          <div class="spec"><div class="spec-val">6</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">13 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20na%20Balada%20Inflável!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <!-- ESPECIAIS -->
+    <div class="produto-card" data-cat="especial">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.05.jpeg" alt="Roda Gigante" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🎡</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Especial</span>
+        <h3>Roda Gigante Inflável</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Pula Pula</span>
+          <span class="produto-feature">Cavalinho</span>
+          <span class="produto-feature">Mini Escalada</span>
+          <span class="produto-feature">Escorregador</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">5,5×4,5m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">4</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">10 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20na%20Roda%20Gigante%20Inflável!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="especial">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.13 (2).jpeg" alt="Trem Importado" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🚂</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Especial</span>
+        <h3>Trem Importado</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Pula Pula</span>
+          <span class="produto-feature">João Bobo</span>
+          <span class="produto-feature">Escalada</span>
+          <span class="produto-feature">Escorregador</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">9×3m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">4</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">8 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Trem%20Importado!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="especial">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.15.jpeg" alt="Canhão de Espuma" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">💨</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Especial</span>
+        <h3>Canhão de Espuma</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Diversão extrema</span>
+          <span class="produto-feature">Espuma de sabão</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">Extra</div><div class="spec-lbl">Tipo</div></div>
+          <div class="spec"><div class="spec-val">Todos</div><div class="spec-lbl">Idades</div></div>
+          <div class="spec"><div class="spec-val">✅</div><div class="spec-lbl">Disponível</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Canhão%20de%20Espuma!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="especial">
+      <img class="produto-img" src="images/WhatsApp Image 2025-12-17 at 09.24.06.jpeg" alt="Carrinho de Pipoca Vintage" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🍿</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Especial</span>
+        <h3>Carrinho de Pipoca Vintage + Algodão Doce</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Pipoca Vintage</span>
+          <span class="produto-feature">Algodão Doce</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">Fest</div><div class="spec-lbl">Marca</div></div>
+          <div class="spec"><div class="spec-val">Todos</div><div class="spec-lbl">Idades</div></div>
+          <div class="spec"><div class="spec-val">✅</div><div class="spec-lbl">Disponível</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Carrinho%20de%20Pipoca!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="especial toboga">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.12 (4).jpeg" alt="Hipokids" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">🦛</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Especial</span>
+        <h3>Hipokids</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Pula Pula</span>
+          <span class="produto-feature">Obstáculo</span>
+          <span class="produto-feature">Piscina de Bolinhas</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">6×3m</div><div class="spec-lbl">Dimensão</div></div>
+          <div class="spec"><div class="spec-val">4</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">8 anos</div><div class="spec-lbl">Idade máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20no%20Hipokids!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+    <div class="produto-card" data-cat="especial">
+      <img class="produto-img" src="images/WhatsApp Image 2026-02-24 at 19.23.16.jpeg" alt="Cama Elástica" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="produto-img-placeholder" style="display:none">⭕</div>
+      <div class="produto-body">
+        <span class="produto-categoria">Especial</span>
+        <h3>Cama Elástica</h3>
+        <div class="produto-features">
+          <span class="produto-feature">Vários tamanhos</span>
+          <span class="produto-feature">2,45m a 4m</span>
+        </div>
+        <div class="produto-specs">
+          <div class="spec"><div class="spec-val">2,45–4m</div><div class="spec-lbl">Diâmetro</div></div>
+          <div class="spec"><div class="spec-val">3</div><div class="spec-lbl">Crianças</div></div>
+          <div class="spec"><div class="spec-val">80kg</div><div class="spec-lbl">Peso máx.</div></div>
+        </div>
+        <a href="https://wa.me/5515997783080?text=Olá!%20Tenho%20interesse%20na%20Cama%20Elástica!" class="produto-cta" target="_blank">📲 Pedir Orçamento</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="sobre-grid">
+    <div class="sobre-fotos">
+      <div class="sobre-foto">
+        <img src="images/WhatsApp Image 2026-03-02 at 08.37.36.jpeg" alt="Fest Folia em evento" onerror="this.style.background='linear-gradient(135deg,#FFD64E,#F59A2E)'">
+      </div>
+      <div class="sobre-foto">
+        <img src="images/WhatsApp Image 2026-02-24 at 19.23.03 (2).jpeg" alt="Brinquedos Fest Folia" onerror="this.style.background='linear-gradient(135deg,#35C2D4,#1FA8BA)'">
+      </div>
+      <div class="sobre-foto">
+        <img src="images/WhatsApp Image 2026-02-24 at 19.23.16 (4).jpeg" alt="Crianças se divertindo" onerror="this.style.background='linear-gradient(135deg,#FF6B9D,#e0559f)'">
+      </div>
+    </div>
+    <div class="sobre-texto">
+      <div class="section-tag">Nossa História</div>
+      <h2>Transformando momentos em <em>lembranças felizes</em></h2>
+      <p>A Fest Folia Eventos nasceu em 1997, movida pelo sonho de levar alegria, diversão e momentos inesquecíveis para famílias e eventos em Sorocaba e região.</p>
+      <p>Ao longo de quase três décadas, conquistamos muito mais do que experiência: ganhamos credibilidade, amizades e gerações de clientes. Crianças que brincaram conosco lá no início cresceram e hoje confiam na Fest Folia para levar diversão aos seus próprios filhos.</p>
+      <p>Com uma grande linha de brinquedos infláveis importados e exclusivos, sempre selecionados com extremo cuidado, nos consolidamos como a melhor empresa de locação de brinquedos de Sorocaba e região.</p>
+      <div class="sobre-diferenciais">
+        <div class="sobre-dif">Brinquedos importados e exclusivos</div>
+        <div class="sobre-dif">Higienização completa garantida</div>
+        <div class="sobre-dif">Motores importados blindados</div>
+        <div class="sobre-dif">Monitores treinados e uniformizados</div>
+        <div class="sobre-dif">Sem taxa de montagem em Sorocaba</div>
+        <div class="sobre-dif">27+ anos de tradição e credibilidade</div>
+      </div>
+      <a href="https://wa.me/5515997783080?text=Olá!%20Quero%20saber%20mais%20sobre%20a%20Fest%20Folia!" class="btn-primary" target="_blank" style="display:inline-flex;margin-top:8px">
+        📲 Falar com a Fest Folia
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SEGURANÇA -->
+<section class="seguranca">
+  <div class="section-header">
+    <div class="section-tag">Qualidade & Segurança</div>
+    <h2 class="section-title">Sua tranquilidade é nossa prioridade</h2>
+    <p class="section-sub">Todos os nossos brinquedos seguem os mais altos padrões de qualidade e segurança.</p>
+  </div>
+  <div class="seguranca-grid">
+    <div class="seg-card">
+      <span class="seg-icon">⚡</span>
+      <h3>Motores Importados Blindados</h3>
+      <p>Todos os infláveis acompanham motor importado blindado com cabeamento em cabo PP, garantindo maior segurança e durabilidade.</p>
+    </div>
+    <div class="seg-card">
+      <span class="seg-icon">🧴</span>
+      <h3>Higienização Profissional</h3>
+      <p>Higienização completa antes e após cada evento. Sua criança brinca em ambiente 100% limpo e seguro.</p>
+    </div>
+    <div class="seg-card">
+      <span class="seg-icon">👮</span>
+      <h3>Monitores Especializados</h3>
+      <p>Nossa equipe é uniformizada e devidamente treinada para proporcionar um atendimento de qualidade e segurança.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="galeria" id="galeria">
+  <div class="section-header">
+    <div class="section-tag">Galeria de Fotos</div>
+    <h2 class="section-title">Momentos de Alegria</h2>
+    <p class="section-sub">Veja nossos brinquedos em ação! Qualidade que você pode ver em cada foto.</p>
+  </div>
+  <div class="galeria-grid" id="galeria-grid">
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2025-12-17 at 09.23.57.jpeg" alt="Tobogã Leão" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.16 (2).jpeg" alt="Touro Mecânico" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.05.jpeg" alt="Roda Gigante Inflável" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.11.30.jpeg" alt="Futebol de Sabão Aberto" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-03-02 at 08.37.33.jpeg" alt="Futebol Coberto" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.03.jpeg" alt="Tobogã Americano" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.12 (4).jpeg" alt="Hipokids" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.13 (2).jpeg" alt="Trem Importado" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.14 (3).jpeg" alt="Mini Pocket Pirata" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-03-02 at 08.37.04 (3).jpeg" alt="Barco Pirata" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.17 (1).jpeg" alt="Guerra de Cotonete" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.15.jpeg" alt="Canhão de Espuma" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.16.jpeg" alt="Cama Elástica" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-03-02 at 08.37.35 (3).jpeg" alt="Castelo Colorido" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-03-02 at 08.37.36 (1).jpeg" alt="Mickey Importado" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-03-02 at 08.37.35.jpeg" alt="Mini Tobogã Fundo do Mar" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.05 (2).jpeg" alt="Tobogã Colorido" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.10.jpeg" alt="Mini Tobogã na Piscina" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.05 (1).jpeg" alt="Roda Gigante" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.16 (4).jpeg" alt="Touro Mecânico" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-03-02 at 08.37.04.jpeg" alt="Tobogã Mickey e Minnie" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.04.jpeg" alt="Castelo Palhaço" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-03-02 at 08.37.36 (2).jpeg" alt="Futebol Coberto Exclusivo" loading="lazy"></div>
+    <div class="galeria-item" onclick="abrirLightbox(this)"><img src="images/WhatsApp Image 2026-02-24 at 19.23.11 (2).jpeg" alt="Hipokids Aéreo" loading="lazy"></div>
+  </div>
+  <div class="galeria-btn-wrap">
+    <a href="https://www.instagram.com/festfoliaeventos" target="_blank" class="btn-ver-mais">
+      📸 Ver mais no Instagram @festfoliaeventos
+    </a>
+  </div>
+</section>
+
+<!-- ATENDIMENTO -->
+<section class="atendimento" id="atendimento">
+  <div class="section-header">
+    <div class="section-tag">Área de Atendimento</div>
+    <h2 class="section-title">Levamos diversão até você!</h2>
+    <p class="section-sub">Atendemos Sorocaba e toda a região com o mesmo carinho e dedicação de sempre.</p>
+  </div>
+  <div class="cidades-grid">
+    <div class="cidade-tag">📍 Sorocaba</div>
+    <div class="cidade-tag">📍 Araçoiaba da Serra</div>
+    <div class="cidade-tag">📍 Porto Feliz</div>
+    <div class="cidade-tag">📍 Votorantim</div>
+    <div class="cidade-tag">📍 Itu</div>
+    <div class="cidade-tag">📍 Salto</div>
+    <div class="cidade-tag">📍 Iperó</div>
+    <div class="cidade-tag">📍 Boituva</div>
+    <div class="cidade-tag">📍 Piedade</div>
+  </div>
+  <p style="opacity:.8;font-size:14px;margin-top:10px">* Consulte taxas de deslocamento para cidades fora da região central de Sorocaba.</p>
+  <a href="https://wa.me/5515997783080?text=Olá!%20Gostaria%20de%20verificar%20o%20atendimento%20na%20minha%20cidade." class="contato-cta" target="_blank" style="margin-top:32px">
+    📲 Verificar Disponibilidade
+  </a>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="section-header">
+    <div class="section-tag">Fale Conosco</div>
+    <h2 class="section-title">Faça seu orçamento agora!</h2>
+    <p class="section-sub">Nossa equipe está pronta para criar a festa perfeita para você.</p>
+  </div>
+  <div class="contato-cards">
+    <div class="contato-card">
+      <span class="icon">📱</span>
+      <h3>WhatsApp / Telefone</h3>
+      <a href="https://wa.me/5515997783080" target="_blank">(15) 99778-3080</a><br>
+      <a href="https://wa.me/5515997727292" target="_blank" style="font-size:16px;opacity:.8">(15) 99772-7292</a>
+    </div>
+    <div class="contato-card">
+      <span class="icon">⏰</span>
+      <h3>Horário de Atendimento</h3>
+      <p>Segunda a Sábado<br>9h às 20h</p>
+    </div>
+    <div class="contato-card">
+      <span class="icon">📸</span>
+      <h3>Instagram</h3>
+      <a href="https://www.instagram.com/festfoliaeventos" target="_blank">@festfoliaeventos</a>
+    </div>
+  </div>
+  <a href="https://wa.me/5515997783080?text=Olá!%20Gostaria%20de%20fazer%20um%20orçamento%20para%20minha%20festa!" class="contato-cta" target="_blank">
+    📲 Solicitar Orçamento Grátis
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong>Fest Folia Eventos</strong> — Locação de Brinquedos Infláveis para Festas e Eventos</p>
+  <p style="margin-top:8px">Sorocaba, SP · <a href="tel:+5515997783080">(15) 99778-3080</a> · <a href="https://www.instagram.com/festfoliaeventos" target="_blank">@festfoliaeventos</a></p>
+  <p style="margin-top:12px;font-size:12px;opacity:.5">© 2025 Fest Folia Eventos. Todos os direitos reservados. · Site por <a href="https://www.instagram.com/aqv_agenciademarketingdigital/" target="_blank" style="color:#F59A2E">AQV Agência</a></p>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="wpp-float">
+  <div class="wpp-label">💬 Fale conosco agora!</div>
+  <a href="https://wa.me/5515997783080?text=Olá!%20Vi%20o%20site%20e%20gostaria%20de%20um%20orçamento!" class="wpp-btn" target="_blank">📲</a>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="fecharLightbox()">
+  <button class="lightbox-close" onclick="fecharLightbox()">✕</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<script>
+// Menu mobile
+function toggleMenu() {
+  const nav = document.getElementById('nav');
+  nav.classList.toggle('aberta');
+}
+
+// Fechar menu ao clicar link
+document.querySelectorAll('nav a').forEach(a => {
+  a.addEventListener('click', () => {
+    document.getElementById('nav').classList.remove('aberta');
+  });
+});
+
+// Filtro de produtos
+function filtrar(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('ativo'));
+  btn.classList.add('ativo');
+  document.querySelectorAll('.produto-card').forEach(card => {
+    if (cat === 'todos' || card.dataset.cat.includes(cat)) {
+      card.classList.remove('escondido');
+    } else {
+      card.classList.add('escondido');
+    }
+  });
+}
+
+// Lightbox
+function abrirLightbox(el) {
+  const img = el.querySelector('img');
+  document.getElementById('lightbox-img').src = img.src;
+  document.getElementById('lightbox').classList.add('aberta');
+  document.body.style.overflow = 'hidden';
+}
+
+function fecharLightbox() {
+  document.getElementById('lightbox').classList.remove('aberta');
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') fecharLightbox();
+});
+
+// Contador animado
+function animarContadores() {
+  document.querySelectorAll('[data-target]').forEach(el => {
+    const target = +el.dataset.target;
+    let current = 0;
+    const step = target / 50;
+    const interval = setInterval(() => {
+      current = Math.min(current + step, target);
+      el.textContent = Math.floor(current);
+      if (current >= target) clearInterval(interval);
+    }, 30);
+  });
+}
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      animarContadores();
+      observer.disconnect();
+    }
+  });
+});
+observer.observe(document.querySelector('.stats-bar'));
+</script>
+</body>
+</html>
